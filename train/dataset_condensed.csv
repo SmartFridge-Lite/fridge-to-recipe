@@ -1,0 +1,95 @@
+use,class_id,class,item,category,total,note
+Y,1,apple,apple,fruit,2753,
+Y,2,lemon,lemon,fruit,301,
+Y,3,lime,lime,fruit,130,
+Y,4,avocado,avocado,fruit,829,
+Y,5,tomato,tomato,vegetable,2630,
+Y,6,cucumber,cucumber,vegetable,210,
+Y,7,carrot,carrot,vegetable,1192,
+Y,8,bell_pepper,bell_pepper,vegetable,893,
+Y,9,broccoli,broccoli,vegetable,244,
+Y,10,lettuce,lettuce,vegetable,1973,
+Y,11,spinach,spinach,vegetable,1297,
+Y,12,onion,onion,vegetable,1030,
+Y,13,potato,potato,vegetable,1858,
+Y,14,mushroom,mushroom,vegetable,1054,
+Y,15,zucchini,zucchini,vegetable,261,
+Y,16,milk,milk,dairy_eggs,2978,
+Y,17,cheese,cheese,dairy_eggs,2982,
+Y,18,butter,butter,dairy_eggs,2285,margarine counts as butter (row below)
+Y,18,butter,margarine,dairy_eggs,721,counts as butter
+Y,19,cream,cream,dairy_eggs,3014,
+Y,20,egg,egg,dairy_eggs,3005,
+Y,21,beef,beef,meat_fish,2380,minced meat counts as beef (row below)
+Y,21,beef,minced_meat,meat_fish,639,counts as beef
+Y,22,ham,ham,meat_fish,2965,
+Y,23,sausage,sausage,meat_fish,2408,salami counts as sausage (row below)
+Y,23,sausage,salami,meat_fish,572,counts as sausage
+Y,24,bread,bread,bakery_grains,2976,
+Y,25,corn,corn,vegetable,1518,
+Y,26,celery,celery,vegetable,88,
+Y,27,spring_onion,spring_onion,vegetable,19,thin class
+Y,28,pickles,pickles,vegetable,2308,
+Y,30,mustard,mustard,condiment,3003,
+Y,31,yogurt,yogurt,dairy_eggs,2990,
+Y,32,chicken,chicken,meat_fish,2975,
+Y,33,bacon,bacon,meat_fish,2508,
+Y,37,jam,jam,pantry,3004,
+Y,39,peanut_butter,peanut_butter,pantry,3007,
+Y,40,mayonnaise,mayonnaise,condiment,2993,
+Y,41,ketchup,ketchup,condiment,2984,
+Y,42,tomato_sauce,tomato_sauce,pantry,3004,includes tinned tomatoes
+Y,43,olives,olives,pantry,3005,
+Y,46,pasta,pasta,bakery_grains,3005,
+Y,47,rice,rice,bakery_grains,3002,
+Y,48,flour,flour,bakery_grains,2995,
+Y,49,sugar,sugar,pantry,2990,
+Y,50,cereal,cereal,bakery_grains,3002,
+Y,51,beans,beans,pantry,2968,tinned beans and chickpeas
+Y,52,nuts,nuts,pantry,3001,
+O,0,other,juice,drinks,2994,moved to other on 21 Dec (was class 36): bottles look like other drinks
+O,0,other,tuna,meat_fish,2948,moved to other on 21 Dec (was class 35): too many false flags
+O,0,other,oil,pantry,3009,moved to other on 21 Dec (was class 44): too many false flags
+O,0,other,vinegar,pantry,2995,moved to other on 21 Dec (was class 45): too many false flags
+O,0,other,shrimp,meat_fish,2629,moved to other on 23 Dec (was class 29): too many false flags
+O,0,other,salmon,meat_fish,3000,moved to other on 23 Dec (was class 34): too many false flags
+O,0,other,honey,pantry,3001,moved to other on 23 Dec (was class 38): too many false flags
+O,0,other,chocolate,pantry,2996,moved to other on 23 Dec (was class 53): too many false flags
+O,0,other,spices,pantry,2985,moved to other on 23 Dec (was class 54): too many false flags
+O,0,other,tortilla,bakery_grains,131,
+O,0,other,dips,condiment,277,
+O,0,other,hot_sauce,condiment,189,
+O,0,other,salad_dressing,condiment,281,
+O,0,other,soy_sauce,condiment,294,
+O,0,other,dessert,dairy_eggs,272,
+O,0,other,beer,drinks,285,
+O,0,other,soda,drinks,294,
+O,0,other,banana,fruit,297,
+O,0,other,grapefruit,fruit,36,
+O,0,other,kiwi,fruit,26,
+O,0,other,mandarin,fruit,67,
+O,0,other,mango,fruit,36,
+O,0,other,melon,fruit,100,
+O,0,other,orange,fruit,100,
+O,0,other,peach,fruit,51,
+O,0,other,pear,fruit,100,
+O,0,other,pineapple,fruit,26,
+O,0,other,pomegranate,fruit,28,
+O,0,other,watermelon,fruit,94,
+O,0,other,fish,meat_fish,186,
+O,0,other,fish_roe_spread,meat_fish,204,
+O,0,other,herring,meat_fish,295,
+O,0,other,liver_pate,meat_fish,291,
+O,0,other,tofu,meat_fish,196,
+O,0,other,ready_meal,prepared,269,
+O,0,other,asparagus,vegetable,7,
+O,0,other,cabbage,vegetable,40,
+O,0,other,eggplant,vegetable,49,
+O,0,other,garlic,vegetable,49,
+O,0,other,ginger,vegetable,37,
+O,0,other,green_beans,vegetable,194,
+O,0,other,peas,vegetable,188,
+O,0,other,sweet_potato,vegetable,62,
+N,,,fermented_milk,dairy_eggs,0,skipped: looks like yogurt
+N,,,quark,dairy_eggs,0,skipped: looks like yogurt
+N,,,sour_cream,dairy_eggs,0,skipped: looks identical to yogurt

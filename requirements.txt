@@ -1,0 +1,10 @@
+# Libraries the notebooks use. Versions they were tested with locally are in the comments.
+ultralytics       # 8.4.220
+open_clip_torch   # 4.3.0
+torch             # 2.15.0
+torchvision       # 0.29.2
+safetensors       # 0.8.0
+scikit-learn      # 1.9.1
+pandas            # 3.1.1
+numpy             # 2.4.6
+pillow            # 13.0.0

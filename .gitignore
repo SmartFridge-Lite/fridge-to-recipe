@@ -1,0 +1,6 @@
+# Embeddings: go in the Release
+embeddings.npz
+
+# Clutter from macOS and Jupyter
+.DS_Store
+.ipynb_checkpoints/
